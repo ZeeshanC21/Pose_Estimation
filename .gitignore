@@ -1,0 +1,17 @@
+# Ignore virtual environments
+pose3d/
+.venv/
+venv/
+
+# Ignore checkpoints and outputs
+outputs/checkpoints/
+outputs/logs/
+
+# Ignore dataset files
+data/
+*.zip
+
+# Ignore large binaries
+*.dll
+*.lib
+*.pyd
